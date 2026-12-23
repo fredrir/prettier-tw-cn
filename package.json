@@ -1,0 +1,36 @@
+{
+  "name": "prettier-tw-cn",
+  "version": "0.1.0",
+  "description": "Prettier plugin that splits long Tailwind class strings into cn() arguments.",
+  "keywords": [
+    "prettier",
+    "prettier-plugin",
+    "tailwindcss",
+    "cn"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "format": "prettier --write .",
+    "prepare": "tsc"
+  },
+  "peerDependencies": {
+    "prettier": "^3.10.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "prettier": "^3.10.2",
+    "typescript": "^7.1.2"
+  }
+}
