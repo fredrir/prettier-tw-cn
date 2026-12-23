@@ -8,29 +8,44 @@
     "tailwindcss",
     "cn"
   ],
+  "homepage": "https://github.com/fredrir/prettier-tw-cn#readme",
+  "bugs": {
+    "url": "https://github.com/fredrir/prettier-tw-cn/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fredrir/prettier-tw-cn.git"
+  },
+  "license": "MIT",
+  "author": "fredrir",
   "type": "module",
-  "sideEffects": false,
-  "files": [
-    "dist"
-  ],
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
       "default": "./dist/index.js"
     }
   },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "build": "tsc",
     "dev": "tsc --watch",
     "format": "prettier --write .",
     "prepare": "tsc"
   },
-  "peerDependencies": {
-    "prettier": "^3.10.0"
+  "dependencies": {
+    "undici-types": "^8.9.0"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
     "prettier": "^3.10.2",
     "typescript": "^7.1.2"
-  }
+  },
+  "peerDependencies": {
+    "prettier": "^3.10.0"
+  },
+  "sideEffects": false
 }
